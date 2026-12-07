@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project name="Kierunek. - skrócony etap do 05.12.2026" company="Szponciciele" webLink="" view-date="2026-10-12" view-index="0" gantt-divider-location="1111" resource-divider-location="380" version="3.3.3330" locale="pl_PL">
-  <description>Termin oddania pozostaje 18.01.2027. Skrócono około 3x wyłącznie zadania przewidziane do zakończenia do 05.12.2026 (T01-T14 i T18): 109.6 h → 36.6 h. Łączny nakład całego projektu: 147.2 h → 74.2 h. Daty kamieni milowych pozostają bez zmian: M1 27.10.2026, M2 26.11.2026 i M3 18.01.2027. Zadania T15-T17 i T19-T20 zachowują daty rozpoczęcia, zakończenia oraz nakłady. W skracanych zadaniach nakłady podzielono przez 3 i zaokrąglono do 0,1 h, a czasy do pełnych dni w górę. Zachowano 20 zadań, 3 kamienie milowe, zależności FS/FF i 5 wykonawców po 6 h tygodniowo. To osobny wariant terminów i nakładów. Procentów ukończenia nie zwiększano; skrót planu nie zastępuje wyników oceny modelu ani odbioru końcowego.
+<project name="Kierunek. - zakres postępu do 05.12.2026" company="Szponciciele" webLink="" view-date="2026-10-05" view-index="0" gantt-divider-location="1111" resource-divider-location="380" version="3.3.3330" locale="pl_PL">
+  <description>Termin oddania pozostaje 18.01.2027. Skrócono około 3x wyłącznie zadania przewidziane do zakończenia do 05.12.2026 (T01-T14 i T18): 109.6 h → 36.6 h. Łączny nakład całego projektu: 147.2 h → 74.2 h. Daty kamieni milowych pozostają bez zmian: M1 27.10.2026, M2 26.11.2026 i M3 18.01.2027. Zadania T15-T17 i T19-T20 zachowują daty rozpoczęcia, zakończenia oraz nakłady. W skracanych zadaniach nakłady podzielono przez 3 i zaokrąglono do 0,1 h, a czasy do pełnych dni w górę. Zachowano 20 zadań, 3 kamienie milowe, zależności FS/FF i 5 wykonawców po 6 h tygodniowo. Kolory i oznaczenia zachowano zgodnie z oryginałem, bez ponownego przypisywania ich po skróceniu czasów. To osobny wariant terminów i nakładów. Procentów ukończenia nie zwiększano; skrót planu nie zastępuje wyników oceny modelu ani odbioru końcowego.
 
-LEGENDA: czerwone paski - ścieżka krytyczna; niebieskie - zadania z zapasem; żółte - rezerwy; czarne grube paski - etapy; romby - kamienie milowe; strzałki - zależności. FS: koniec-początek; FF: koniec-koniec. Wypełnienie pasków pokazuje zapisany procent wykonania. Po włączeniu porównania plan bazowy pokazuje terminy sprzed skrócenia.</description>
-  <view zooming-state="default:4" id="gantt-chart">
+LEGENDA DIAGRAMU
+Czerwone paski: zadania krytyczne - ich opóźnienie przesuwa termin zakończenia.
+Niebieskie paski: zadania z zapasem czasu.
+Żółte paski: jawne rezerwy na poprawki; mogą należeć do ścieżki krytycznej.
+Kreskowanie paskow: dodatkowe wyróżnienie ścieżki krytycznej po włączeniu jej widoku.
+Grube paski z zakończonymi rogami: etapy sumaryczne.
+Romby: kamienie milowe M1, M2 i M3, czas trwania 0 dni.
+Cienkie czarne linie ze strzalkami: zależności, a nie dodatkowe zadania.
+FS (koniec-początek): następne zadanie rusza po poprzednim.
+FF (koniec-koniec): T05 nie kończy konfiguracji modelu przed wyborem wariantu w T02.
+Czarne wypełnienie paska postępu i kolumna %: wykonanie zadania.
+Szare pionowe pola: weekendy. Fioletowe pola: święta i przerwa zespołu.
+</description>
+  <view zooming-state="default:6" id="gantt-chart">
     <field id="tpd3" name="Nazwa zadania" width="500" order="0" />
     <field id="tpd4" name="Data rozpoczęcia" width="110" order="1" />
     <field id="tpd5" name="Data zakończenia" width="110" order="2" />
@@ -59,7 +71,7 @@ LEGENDA: czerwone paski - ścieżka krytyczna; niebieskie - zadania z zapasem; �
       <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text" />
     </taskproperties>
     <task id="101" uid="35b39b4db537451a88a45a493589c097" name="1. Analiza i domknięcie wymagań" color="#283548" meeting="false" start="2026-10-13" duration="4" complete="100" expand="true">
-      <task id="0" uid="ecec1837425f4e84a36384f5d7faa91e" name="T01. Uzgodnić wymagania i scenariusze odbioru [2 h]" color="#3976b8" meeting="false" start="2026-10-13" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="0" uid="ecec1837425f4e84a36384f5d7faa91e" name="T01. Uzgodnić wymagania i scenariusze odbioru [2 h]" color="#bd3b4b" meeting="false" start="2026-10-13" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2 h. Czas: 2 dni roboczych. Zapas: 20 dni. Poprzedniki: brak. Kryterium: Lista wymagań i scenariuszy obejmuje cały zakres MVP.
 Etap do 05.12 skrócony 3x: poprzednio 6 h i 5 dni, start 2026-10-13. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="1" type="2" difference="0" hardness="Strong" />
@@ -67,7 +79,7 @@ Etap do 05.12 skrócony 3x: poprzednio 6 h i 5 dni, start 2026-10-13. Procent wy
         <depend id="3" type="2" difference="0" hardness="Strong" />
         <depend id="5" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="1" uid="e2b55cf71d054a6a9a0e46540c8e08cf" name="T02. Sprawdzić API i porównać modele LLM [2 h]" color="#3976b8" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="1" uid="e2b55cf71d054a6a9a0e46540c8e08cf" name="T02. Sprawdzić API i porównać modele LLM [2 h]" color="#bd3b4b" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2 h. Czas: 2 dni roboczych. Zapas: 20 dni. Poprzedniki: T01 FS. Kryterium: Próba API działa. Porównano co najmniej dwa lokalne modele lub warianty LLM na tych samych pytaniach; zapisano nazwę, wersję, kwantyzację i wybrano wariant bazowy.
 Etap do 05.12 skrócony 3x: poprzednio 6 h i 5 dni, start 2026-10-20. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="4" type="2" difference="0" hardness="Strong" />
@@ -75,24 +87,24 @@ Etap do 05.12 skrócony 3x: poprzednio 6 h i 5 dni, start 2026-10-20. Procent wy
       </task>
     </task>
     <task id="102" uid="4104ba16f5ad47c880a678e11c5f01d2" name="2. Projekt rozwiązania" color="#283548" meeting="false" start="2026-10-15" duration="8" complete="100" expand="true">
-      <task id="2" uid="53f156e0110a47e9954d9ec29a6527b1" name="T03. Zaprojektować architekturę i schemat SQLite [2 h]" color="#3976b8" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="2" uid="53f156e0110a47e9954d9ec29a6527b1" name="T03. Zaprojektować architekturę i schemat SQLite [2 h]" color="#bd3b4b" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2 h. Czas: 2 dni roboczych. Zapas: 20 dni. Poprzedniki: T01 FS. Kryterium: ERD i podział modułów określają relacje i izolację danych kont.
 Etap do 05.12 skrócony 3x: poprzednio 6 h i 5 dni, start 2026-10-20. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="4" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="3" uid="17de4211a7204f0ebc77f03ec64ea732" name="T04. Przygotować makiety paneli i przebieg ankiety [2 h]" color="#3976b8" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="3" uid="17de4211a7204f0ebc77f03ec64ea732" name="T04. Przygotować makiety paneli i przebieg ankiety [2 h]" color="#bd3b4b" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2 h. Czas: 2 dni roboczych. Zapas: 20 dni. Poprzedniki: T01 FS. Kryterium: Makiety pokazują przejście od rejestracji do rankingu i czatu.
 Etap do 05.12 skrócony 3x: poprzednio 6 h i 5 dni, start 2026-10-20. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="4" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="5" uid="9207362ef4814663a22ec0ca8ba787e6" name="T05. Uruchomić Docker, SQLite i model w Ollamie [2 h]" color="#3976b8" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="5" uid="9207362ef4814663a22ec0ca8ba787e6" name="T05. Uruchomić Docker, SQLite i model w Ollamie [2 h]" color="#bd3b4b" meeting="false" start="2026-10-15" duration="2" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2 h. Czas: 2 dni roboczych. Zapas: 20 dni. Poprzedniki: T01 FS, T02 FF. Kryterium: Docker Compose uruchamia aplikację i Ollamę. Wersja modelu jest wskazana, a SQLite i model pozostają po restarcie w trwałych wolumenach. Środowisko jest przygotowywane równolegle z projektem i próbą modeli; konfiguracja końcowa nie kończy się przed wyborem modelu T02.
 Etap do 05.12 skrócony 3x: poprzednio 6 h i 5 dni, start 2026-10-20. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="6" type="2" difference="0" hardness="Strong" />
         <depend id="7" type="2" difference="0" hardness="Strong" />
         <depend id="8" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="4" uid="24c0e861a489433ea956d6fa949ed63c" name="M1. Specyfikacja i projekt gotowe" color="#3976b8" meeting="true" start="2026-10-27" duration="0" complete="100" expand="true" cost-manual-value="0" cost-calculated="false" thirdDate="2026-10-27" thirdDate-constraint="1">
+      <task id="4" uid="24c0e861a489433ea956d6fa949ed63c" name="M1. Specyfikacja i projekt gotowe" color="#bd3b4b" meeting="true" start="2026-10-27" duration="0" complete="100" expand="true" cost-manual-value="0" cost-calculated="false" thirdDate="2026-10-27" thirdDate-constraint="1">
         <notes>Nakład: 0 h. Czas: 0 dni roboczych. Zapas: 14 dni. Poprzedniki: T02 FS, T03 FS, T04 FS. Kryterium: Uzgodnione wymagania, ERD, makiety i wynik próby technicznej.
 Termin i nakład zachowane zgodnie z planem odniesienia. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="6" type="2" difference="0" hardness="Strong" />
@@ -101,24 +113,24 @@ Termin i nakład zachowane zgodnie z planem odniesienia. Procent wykonania pozos
       </task>
     </task>
     <task id="103" uid="988b1850998442fbb558851d721bece6" name="3. Pierwszy działający przyrost MVP" color="#283548" meeting="false" start="2026-10-27" duration="21" complete="100" expand="true">
-      <task id="6" uid="1d0e7312a6744e5bbbd8e68aeed5deda" name="T06. Wykonać konta i profil z wynikami kandydata [2,7 h]" color="#3976b8" meeting="false" start="2026-10-27" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="6" uid="1d0e7312a6744e5bbbd8e68aeed5deda" name="T06. Wykonać konta i profil z wynikami kandydata [2,7 h]" color="#bd3b4b" meeting="false" start="2026-10-27" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2.7 h. Czas: 3 dni roboczych. Zapas: 14 dni. Poprzedniki: T05 FS, M1 FS. Kryterium: Rejestracja, logowanie i zapis ocen działają; konto odczytuje tylko własny profil.
 Etap do 05.12 skrócony 3x: poprzednio 8 h i 7 dni, start 2026-10-27. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="9" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="7" uid="09962403ecdc49bfac6fa44bbd739766" name="T07. Pobrać i ujednolicić oferty studiów z API [2,7 h]" color="#3976b8" meeting="false" start="2026-10-27" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="7" uid="09962403ecdc49bfac6fa44bbd739766" name="T07. Pobrać i ujednolicić oferty studiów z API [2,7 h]" color="#bd3b4b" meeting="false" start="2026-10-27" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2.7 h. Czas: 3 dni roboczych. Zapas: 14 dni. Poprzedniki: T05 FS, M1 FS. Kryterium: Import zapisuje katalog bez duplikatów, źródła i datę; błąd nie usuwa danych.
 Etap do 05.12 skrócony 3x: poprzednio 8 h i 7 dni, start 2026-10-27. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="9" type="2" difference="0" hardness="Strong" />
         <depend id="15" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="8" uid="2e0a2f9f239743a6b9da595df897e4b9" name="T08. Zbudować zapisywaną ankietę i katalog ofert [2,7 h]" color="#3976b8" meeting="false" start="2026-10-27" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="8" uid="2e0a2f9f239743a6b9da595df897e4b9" name="T08. Zbudować zapisywaną ankietę i katalog ofert [2,7 h]" color="#bd3b4b" meeting="false" start="2026-10-27" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2.7 h. Czas: 3 dni roboczych. Zapas: 14 dni. Poprzedniki: T05 FS, M1 FS. Kryterium: Ankieta jest przypisana do konta, można ją powtórzyć; katalog pokazuje oferty.
 Etap do 05.12 skrócony 3x: poprzednio 8 h i 7 dni, start 2026-10-27. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="9" type="2" difference="0" hardness="Strong" />
         <depend id="15" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="9" uid="725cf9cfedd64ce38c167a82a69ecb83" name="T09. Zbudować ranking i zestaw profili do oceny [2,7 h]" color="#3976b8" meeting="false" start="2026-10-30" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="9" uid="725cf9cfedd64ce38c167a82a69ecb83" name="T09. Zbudować ranking i zestaw profili do oceny [2,7 h]" color="#bd3b4b" meeting="false" start="2026-10-30" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2.7 h. Czas: 3 dni roboczych. Zapas: 14 dni. Poprzedniki: T06 FS, T07 FS, T08 FS. Kryterium: Ranking TOP 10 działa. Przygotowano wspólny zestaw 20 profili syntetycznych i 20 pytań z kryteriami oceny oraz źródłami w katalogu; dane i podział testowy są zapisane.
 Etap do 05.12 skrócony 3x: poprzednio 8 h i 7 dni, start 2026-11-05. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="10" type="2" difference="0" hardness="Strong" />
@@ -149,7 +161,7 @@ Etap do 05.12 skrócony 3x: poprzednio 10 h i 9 dni, start 2026-11-17. Procent w
         <depend id="16" type="2" difference="0" hardness="Strong" />
         <depend id="17" type="2" difference="0" hardness="Strong" />
       </task>
-      <task id="14" uid="5de57f4657e64e8b851cf972365f0e42" name="T13. Zintegrować wybrany LLM z bazą i profilem [4 h]" color="#3976b8" meeting="false" start="2026-11-04" duration="4" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
+      <task id="14" uid="5de57f4657e64e8b851cf972365f0e42" name="T13. Zintegrować wybrany LLM z bazą i profilem [4 h]" color="#bd3b4b" meeting="false" start="2026-11-04" duration="4" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 4 h. Czas: 4 dni roboczych. Zapas: 14 dni. Poprzedniki: T09 FS. Kryterium: Model otrzymuje profil, wyniki, ankietę i oferty z bazy. Odpowiedzi i zmiany preferencji są walidowane; ranking przelicza Python. Zapisano konfigurację modelu i kontekstu.
 Etap do 05.12 skrócony 3x: poprzednio 12 h i 10 dni, start 2026-11-17. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
         <depend id="16" type="2" difference="0" hardness="Strong" />
@@ -178,7 +190,7 @@ Termin i nakład zachowane zgodnie z planem odniesienia. Procent wykonania pozos
         <depend id="20" type="2" difference="0" hardness="Strong" />
       </task>
     </task>
-    <task id="106" uid="414d0c9e366347558d2bd37d723951bc" name="6. Dokumentacja i oddanie" color="#283548" meeting="false" start="2026-11-04" duration="42" complete="26" expand="true">
+    <task id="106" uid="414d0c9e366347558d2bd37d723951bc" name="6. Dokumentacja i oddanie" color="#283548" meeting="false" start="2026-11-04" duration="42" complete="50" expand="true">
       <task id="19" uid="7dd737cc62b14568a3681629cc6af6fc" name="T18. Opisać architekturę, algorytm i uruchomienie [2,7 h]" color="#3976b8" meeting="false" start="2026-11-04" duration="3" complete="100" expand="true" cost-manual-value="0" cost-calculated="false">
         <notes>Nakład: 2.7 h. Czas: 3 dni roboczych. Zapas: 32 dni. Poprzedniki: T09 FS. Kryterium: Opis architektury, profilu, rankingu i uruchomienia oraz szkic dokumentacji są przygotowane na podstawie działających modułów. Wyniki ocen i końcowe widoki uzupełnia T19.
 Etap do 05.12 skrócony 3x: poprzednio 8 h i 7 dni, start 2026-11-17. Procent wykonania pozostawiono jak w diagramie źródłowym.</notes>
@@ -231,7 +243,7 @@ Termin i nakład zachowane zgodnie z planem odniesienia. Procent wykonania pozos
   </allocations>
   <vacations />
   <previous>
-    <previous-tasks name="Plan przed skróceniem - do 18.01.2027">
+    <previous-tasks name="Plan do 18.01.2027 - 22.11.2026">
       <previous-task id="101" start="2026-10-13" duration="10" meeting="false" super="true" />
       <previous-task id="0" start="2026-10-13" duration="5" meeting="false" super="false" />
       <previous-task id="1" start="2026-10-20" duration="5" meeting="false" super="false" />

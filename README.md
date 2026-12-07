@@ -95,6 +95,7 @@ Daty kamieni milowych M1 (27.10.2026), M2 (26.11.2026) i oddania M3 (18.01.2027)
 pozostają bez zmian. Zadania T15-T17 i T19-T20 zachowują oryginalne terminy i nakłady.
 Plan odniesienia i diagram postępu do 05.12 pozostają bez zmian; wariant
 nie zwiększa zapisanych procentów wykonania.
+Kolory, symbole, numeracja i oznaczenia zadań są zachowane jak w oryginale.
 
 Pracujemy na `main`. Przed zmianami wykonaj `git pull --ff-only`, po zmianach
 sprawdź aplikację i wyślij mały commit.
