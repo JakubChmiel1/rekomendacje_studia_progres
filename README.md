@@ -104,6 +104,7 @@ Ogólne omówienie Gantta, dokumentacji i aplikacji jest przeznaczone na maksyma
 zakresy prac pięciu osób według przydziałów w skróconym harmonogramie.
 
 - [Ogólne omówienie projektu (2 strony)](dokumentacja/prezentacja/Scenariusz_prezentacji_zespolu.pdf)
+- [Najważniejsze fragmenty kodu z obrazami i opisem (Word, 5 stron)](dokumentacja/prezentacja/Kod_do_prezentacji.docx)
 - [Jakub Chmiel — wymagania i ranking](dokumentacja/prezentacja/Prezentacja_Jakub_Chmiel.pdf)
 - [Jakub Czarnik — architektura, konta i dokumentacja](dokumentacja/prezentacja/Prezentacja_Jakub_Czarnik.pdf)
 - [Błażej Gołda — ankieta, katalog i mapa](dokumentacja/prezentacja/Prezentacja_Blazej_Golda.pdf)
