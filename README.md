@@ -104,7 +104,7 @@ Ogólne omówienie Gantta, dokumentacji i aplikacji jest przeznaczone na maksyma
 zakresy prac pięciu osób według przydziałów w skróconym harmonogramie.
 
 - [Ogólne omówienie projektu (2 strony)](dokumentacja/prezentacja/Scenariusz_prezentacji_zespolu.pdf)
-- [Najważniejsze fragmenty kodu z obrazami i opisem (Word, 5 stron)](dokumentacja/prezentacja/Kod_do_prezentacji.docx)
+- [Najważniejsze fragmenty kodu ze zrzutami VS Code i opisem (Word, 5 stron)](dokumentacja/prezentacja/Kod_do_prezentacji.docx)
 - [Jakub Chmiel — wymagania i ranking](dokumentacja/prezentacja/Prezentacja_Jakub_Chmiel.pdf)
 - [Jakub Czarnik — architektura, konta i dokumentacja](dokumentacja/prezentacja/Prezentacja_Jakub_Czarnik.pdf)
 - [Błażej Gołda — ankieta, katalog i mapa](dokumentacja/prezentacja/Prezentacja_Blazej_Golda.pdf)
@@ -113,6 +113,8 @@ zakresy prac pięciu osób według przydziałów w skróconym harmonogramie.
 
 Każda część indywidualna ma 1 stronę. Materiały dotyczą zakresu do 05.12.2026;
 przywołane pomiary techniczne wykonano 07.12.2026. Termin oddania to 18.01.2027.
+Rzeczywiste zrzuty kodu z Visual Studio Code są także zapisane jako
+[osobne obrazy PNG](dokumentacja/prezentacja/screeny_vscode/).
 
 Pracujemy na `main`. Przed zmianami wykonaj `git pull --ff-only`, po zmianach
 sprawdź aplikację i wyślij mały commit.
