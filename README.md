@@ -90,9 +90,9 @@ Publiczny hosting i tunele nie należą do tej wersji etapu.
 Osobny wariant harmonogramu ze skróceniem około 3 razy zadań etapu do 05.12.2026:
 [plik GanttProject](dokumentacja/harmonogram/harmonogram_skrocony_3x.gan)
 oraz [PDF z eksportu GanttProject](dokumentacja/harmonogram/harmonogram_skrocony_3x.pdf).
-Nakład tego etapu wynosi 36,6 h zamiast 109,6 h, a całego projektu 74,2 h zamiast 147,2 h.
+Nakład tego etapu wynosi 37 h, a całego projektu 75 h. Wszystkie zadania mają nakłady w pełnych godzinach.
 Daty kamieni milowych M1 (27.10.2026), M2 (26.11.2026) i oddania M3 (18.01.2027)
-pozostają bez zmian. Zadania T15-T17 i T19-T20 zachowują oryginalne terminy i nakłady.
+pozostają bez zmian. Zadania T15-T17 i T19-T20 zachowują oryginalne terminy.
 Plan odniesienia i diagram postępu do 05.12 pozostają bez zmian; wariant
 nie zwiększa zapisanych procentów wykonania.
 Kolory, symbole, numeracja i oznaczenia zadań są zachowane jak w oryginale.
