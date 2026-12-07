@@ -102,6 +102,7 @@ Kolory, symbole, numeracja i oznaczenia zadań są zachowane jak w oryginale.
 Ogólne omówienie Gantta, dokumentacji i aplikacji jest przeznaczone na maksymalnie
 10 minut dla całej grupy; może je przedstawić jedna osoba. Osobne materiały opisują
 zakresy prac pięciu osób według przydziałów w skróconym harmonogramie.
+Opisy są napisane prostym językiem. Zrzuty kodu w materiałach nie pokazują kursora myszy.
 
 - [Ogólne omówienie projektu (2 strony)](dokumentacja/prezentacja/Scenariusz_prezentacji_zespolu.pdf)
 - [Najważniejsze fragmenty kodu ze zrzutami VS Code i opisem (Word, 5 stron)](dokumentacja/prezentacja/Kod_do_prezentacji.docx)
