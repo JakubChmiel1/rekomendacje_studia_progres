@@ -97,20 +97,20 @@ Plan odniesienia i diagram postępu do 05.12 pozostają bez zmian; wariant
 nie zwiększa zapisanych procentów wykonania.
 Kolory, symbole, numeracja i oznaczenia zadań są zachowane jak w oryginale.
 
-## Scenariusze prezentacji
+## Materiały do omówienia projektu
 
-Materiały zawierają gotowy tekst do powiedzenia, kolejność pokazywania ekranów,
-omówienie Gantta i dokumentacji oraz podział na prace gotowe, trwające i planowane.
-Podział osób odpowiada przydziałom w skróconym harmonogramie.
+Ogólne omówienie Gantta, dokumentacji i aplikacji jest przeznaczone na maksymalnie
+10 minut dla całej grupy; może je przedstawić jedna osoba. Osobne materiały opisują
+zakresy prac pięciu osób według przydziałów w skróconym harmonogramie.
 
-- [Wspólny scenariusz zespołu (5 stron)](dokumentacja/prezentacja/Scenariusz_prezentacji_zespolu.pdf)
+- [Ogólne omówienie projektu (2 strony)](dokumentacja/prezentacja/Scenariusz_prezentacji_zespolu.pdf)
 - [Jakub Chmiel — wymagania i ranking](dokumentacja/prezentacja/Prezentacja_Jakub_Chmiel.pdf)
 - [Jakub Czarnik — architektura, konta i dokumentacja](dokumentacja/prezentacja/Prezentacja_Jakub_Czarnik.pdf)
 - [Błażej Gołda — ankieta, katalog i mapa](dokumentacja/prezentacja/Prezentacja_Blazej_Golda.pdf)
 - [Kornel Barć — API i integracja LLM](dokumentacja/prezentacja/Prezentacja_Kornel_Barc.pdf)
 - [Kamil Harczuk — Docker, integracja i testy](dokumentacja/prezentacja/Prezentacja_Kamil_Harczuk.pdf)
 
-Każda część indywidualna ma 2 strony. Prezentacja dotyczy zakresu do 05.12.2026;
+Każda część indywidualna ma 1 stronę. Materiały dotyczą zakresu do 05.12.2026;
 przywołane pomiary techniczne wykonano 07.12.2026. Termin oddania to 18.01.2027.
 
 Pracujemy na `main`. Przed zmianami wykonaj `git pull --ff-only`, po zmianach
