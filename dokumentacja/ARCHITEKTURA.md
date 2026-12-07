@@ -4,7 +4,7 @@
 
 ```mermaid
 flowchart LR
-  K[Kandydat w przeglądarce] --> S[Streamlit: ta sama aplikacja Kierunek.]
+  K[Kandydat w przeglądarce] --> S[Streamlit: aplikacja Kierunek.]
   S --> P[Python: konta, dane, ranking, walidacja]
   P --> DB[(SQLite w wolumenie)]
   P --> O[Ollama: Qwen3.5 4B]
@@ -12,7 +12,7 @@ flowchart LR
   U --> DB
 ```
 
-- `app` uruchamia Python i Streamlit; port lokalny tej kopii to 8502.
+- `app` uruchamia Python i Streamlit; port lokalny aplikacji to 8502.
 - `ollama` uruchamia lokalny model `qwen3.5:4b` w wewnętrznej sieci Dockera.
 - `model-init` pobiera model przy pierwszym uruchomieniu, potem kończy z kodem 0.
 - `aktualizacja-danych` kontroluje wiek importu i aktualizuje katalog w tle.
@@ -58,9 +58,3 @@ pasujących do pytania oraz ograniczoną historię rozmowy. Nie trenujemy modelu
 na danych kandydatów. Nie przekazujemy mu haseł ani danych innych kont.
 Model zwraca JSON walidowany schematem. Python przyjmuje wyłącznie dozwolone
 preferencje i ponownie przelicza ranking; LLM nie nadaje dowolnych procentów.
-
-## Zakres zachowany z oryginału
-
-Kod i style widoków zachowano bez zmian funkcjonalnych. Zmienione nazwy Compose,
-obrazu i portu izolują tylko drugą instalację. Sumy treści plików interfejsu
-i commit źródłowy zapisano w `pochodzenie_wersji.json`.

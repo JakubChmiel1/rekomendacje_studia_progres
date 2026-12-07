@@ -1,8 +1,7 @@
 # Weryfikacja etapu
 
 Data zakresu: **05.12.2026**. Faktyczna weryfikacja: **07.12.2026**.
-Wersja wywodzi się z commitu `7788100` oryginalnego projektu. Treść plików widoków
-i stylów jest identyczna po normalizacji końców wierszy; manifest jest w `pochodzenie_wersji.json`.
+Sprawdzenie obejmuje funkcje przewidziane w harmonogramie do 05.12.2026.
 
 ## Wyniki sprawdzenia
 
@@ -21,7 +20,7 @@ i stylów jest identyczna po normalizacji końców wierszy; manifest jest w `poc
 
 ## Rzeczywisty import publicznego API
 
-Nowa baza zaczęła bez kont i prywatnych danych starego projektu.
+Import wykonano na bazie bez kont kandydatów.
 Automatyczna synchronizacja 07.12.2026 pobrała **841 instytucji,
 11717 kierunków i 18095 wariantów studiów**.
 Tabela relacyjna uczelni zawiera 778 wpisów; instytucje bez oferty

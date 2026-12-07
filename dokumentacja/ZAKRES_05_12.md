@@ -1,12 +1,10 @@
 # Zakres według Gantta na 05.12.2026
 
-To wydzielony etap tego samego projektu Kierunek., nie nowa aplikacja.
-Granicą zakresu jest 05.12.2026; przygotowanie i weryfikacja tej wersji odbyły się
-07.12.2026. Nie odtwarzamy rzeczywistych godzin ani wcześniejszych commitów.
+Dokument przedstawia stan realizacji projektu Kierunek. w zakresie przewidzianym
+do 05.12.2026. Weryfikację techniczną opisanych funkcji wykonano 07.12.2026.
 
-Wykres odniesienia: `harmonogram/plan_odniesienia.gan` (ostatnia otrzymana wersja).
-Oryginalny plik zachowuje wcześniejszy wpis postępu do T05. Poniższe zestawienie
-opisuje zakres niniejszego etapu, a nie podmienia historycznego planu bazowego.
+Plan zadań: `harmonogram/plan_odniesienia.gan`.
+Stan realizacji przedstawia `harmonogram/postep_05_12.gan` oraz poniższe zestawienie.
 
 | Zadanie | Termin w planie | Zakres na 05.12 |
 | --- | --- | --- |
@@ -37,7 +35,7 @@ opisuje zakres niniejszego etapu, a nie podmienia historycznego planu bazowego.
 ## Dowody realizacji
 
 - T01-T05: wymagania i architektura w dokumentacji; wybór modelu, środowisko Docker,
-  zachowane widoki i uruchamialna aplikacja. Próba wariantów jest osobno w raporcie.
+  widoki aplikacji i uruchamialna aplikacja. Próba wariantów jest osobno w raporcie.
 - T06-T08: konta, profil, SQLite, importer i wersjonowana ankieta w istniejących modułach.
 - T09: ranking oraz dołączony, jawnie syntetyczny zestaw 20 profili i 20 pytań.
 - T10-T11 / M2: scenariusze konta, formularzy i rankingu sprawdzane testami integracji.

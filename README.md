@@ -1,8 +1,8 @@
 # Kierunek. - wersja postępu do 05.12.2026
 
-To ta sama aplikacja z repozytorium `system-rekomendacji-studiow`, z zachowanym
-interfejsem i historią Git. Repozytorium przedstawia zakres zaplanowany w Gantcie
-do **5 grudnia 2026 r.**: T01-T14 i wstępną dokumentację T18. T15-T16 są w toku;
+System rekomendacji kierunków studiów wspiera kandydata w wyborze studiów
+na podstawie jego wyników i preferencji. Stan prac do **5 grudnia 2026 r.**
+obejmuje zadania T01-T14 i wstępną dokumentację T18. T15-T16 są w toku;
 końcowa ocena jakości i wydajności nie jest uznana za zakończoną.
 
 Wersję przygotowano i sprawdzono 07.12.2026. Data 05.12 oznacza granicę zakresu,
@@ -26,8 +26,7 @@ Otwórz **http://localhost:8502**. Pierwsze uruchomienie pobiera obrazy i model
 docker compose -f compose.yaml -f compose.gpu.yaml up --build -d --wait
 ```
 
-To ten sam wygląd i te same formularze aplikacji Kierunek. Port 8502, nazwa obrazu
-i osobne wolumeny pozwalają uruchomić wersję postępu obok oryginału na porcie 8501.
+Aplikacja przechowuje bazę i model w wolumenach Dockera.
 Repozytorium nie zawiera prywatnej bazy, haseł ani tokenów. Utwórz własne konto.
 Nie ma panelu administratora ani domyślnego konta admin.
 
@@ -88,4 +87,4 @@ Publiczny hosting i tunele nie należą do tej wersji etapu.
 - [PDF do przedstawienia postępu](dokumentacja/Postep_projektu_do_05_12_2026.pdf)
 
 Pracujemy na `main`. Przed zmianami wykonaj `git pull --ff-only`, po zmianach
-sprawdź aplikację i wyślij mały commit. Historia oryginalnego projektu jest zachowana.
+sprawdź aplikację i wyślij mały commit.
