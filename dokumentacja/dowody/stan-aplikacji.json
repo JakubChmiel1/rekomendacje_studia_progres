@@ -1,0 +1,18 @@
+{
+  "data_weryfikacji": "2026-12-07T12:07:42.229708+00:00",
+  "status_http": 200,
+  "kierunki": 11717,
+  "warianty": 18095,
+  "uczelnie": 778,
+  "konta": 0,
+  "stan_importu": {
+    "stan": "aktualne",
+    "zakonczenie": "2026-12-07T12:06:01.699545+00:00",
+    "wynik": {
+      "instytucje": 841,
+      "kierunki": 11717,
+      "warianty": 18095
+    },
+    "ostatni_import": "2026-12-07 12:06:01.541000+00:00"
+  }
+}

@@ -1,11 +1,11 @@
-name: rekomendacje-studiow
+name: rekomendacje-studia-progres
 
 services:
   app:
     build: .
-    image: rekomendacje-studiow-app
+    image: rekomendacje-studiow-progres-app
     ports:
-      - "127.0.0.1:8501:8501"
+      - "127.0.0.1:8502:8501"
     environment:
       OLLAMA_BASE_URL: http://ollama:11434
       OLLAMA_MODEL: qwen3.5:4b
@@ -19,7 +19,7 @@ services:
 
   aktualizacja-danych:
     build: .
-    image: rekomendacje-studiow-app
+    image: rekomendacje-studiow-progres-app
     command: ["python", "-m", "app.synchronizacja"]
     volumes:
       - sqlite_data:/data

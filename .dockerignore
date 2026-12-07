@@ -17,3 +17,7 @@ data
 output
 .idea
 .vscode
+.secrets
+tmp
+dokumentacja
+badania/wyniki_lokalne

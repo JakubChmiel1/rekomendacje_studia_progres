@@ -24,3 +24,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 output/
+tmp/
+.secrets/
+badania/wyniki_lokalne/

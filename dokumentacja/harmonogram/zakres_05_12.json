@@ -1,0 +1,235 @@
+{
+  "data_graniczna": "2026-12-05",
+  "zadania": [
+    {
+      "id": "T01",
+      "name": "Uzgodnić wymagania i scenariusze odbioru",
+      "start": "2026-10-13",
+      "end": "2026-10-19",
+      "owner": "JC",
+      "work": 6,
+      "done": "Lista wymagań i scenariuszy obejmuje cały zakres MVP.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T02",
+      "name": "Sprawdzić API i porównać modele LLM",
+      "start": "2026-10-20",
+      "end": "2026-10-26",
+      "owner": "KB",
+      "work": 6,
+      "done": "Próba API działa. Porównano co najmniej dwa lokalne modele lub warianty LLM na tych samych pytaniach; zapisano nazwę, wersję, kwantyzację i wybrano wariant bazowy.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T03",
+      "name": "Zaprojektować architekturę i schemat SQLite",
+      "start": "2026-10-20",
+      "end": "2026-10-26",
+      "owner": "JZ",
+      "work": 6,
+      "done": "ERD i podział modułów określają relacje i izolację danych kont.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T04",
+      "name": "Przygotować makiety paneli i przebieg ankiety",
+      "start": "2026-10-20",
+      "end": "2026-10-26",
+      "owner": "BG",
+      "work": 6,
+      "done": "Makiety pokazują przejście od rejestracji do rankingu i czatu.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "M1",
+      "name": "Specyfikacja i projekt gotowe",
+      "start": "2026-10-27",
+      "end": "2026-10-27",
+      "owner": "",
+      "work": 0,
+      "done": "Uzgodnione wymagania, ERD, makiety i wynik próby technicznej.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T05",
+      "name": "Uruchomić Docker, SQLite i model w Ollamie",
+      "start": "2026-10-20",
+      "end": "2026-10-26",
+      "owner": "KH",
+      "work": 6,
+      "done": "Docker Compose uruchamia aplikację i Ollamę. Wersja modelu jest wskazana, a SQLite i model pozostają po restarcie w trwałych wolumenach. Środowisko jest przygotowywane równolegle z projektem i próbą modeli; konfiguracja końcowa nie kończy się przed wyborem modelu T02.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T06",
+      "name": "Wykonać konta i profil z wynikami kandydata",
+      "start": "2026-10-27",
+      "end": "2026-11-04",
+      "owner": "JZ",
+      "work": 8,
+      "done": "Rejestracja, logowanie i zapis ocen działają; konto odczytuje tylko własny profil.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T07",
+      "name": "Pobrać i ujednolicić oferty studiów z API",
+      "start": "2026-10-27",
+      "end": "2026-11-04",
+      "owner": "KB",
+      "work": 8,
+      "done": "Import zapisuje katalog bez duplikatów, źródła i datę; błąd nie usuwa danych.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T08",
+      "name": "Zbudować zapisywaną ankietę i katalog ofert",
+      "start": "2026-10-27",
+      "end": "2026-11-04",
+      "owner": "BG",
+      "work": 8,
+      "done": "Ankieta jest przypisana do konta, można ją powtórzyć; katalog pokazuje oferty.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T09",
+      "name": "Zbudować ranking i zestaw profili do oceny",
+      "start": "2026-11-05",
+      "end": "2026-11-16",
+      "owner": "JC",
+      "work": 8,
+      "done": "Ranking TOP 10 działa. Przygotowano wspólny zestaw 20 profili syntetycznych i 20 pytań z kryteriami oceny oraz źródłami w katalogu; dane i podział testowy są zapisane.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T10",
+      "name": "Zintegrować i sprawdzić główny scenariusz MVP",
+      "start": "2026-11-17",
+      "end": "2026-11-20",
+      "owner": "KH",
+      "work": 4,
+      "done": "Na nowym koncie: profil, ankieta, ranking i ponowne odczytanie zapisanych danych.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T11",
+      "name": "Usunąć blokery MVP w rezerwie integracyjnej",
+      "start": "2026-11-23",
+      "end": "2026-11-25",
+      "owner": "KH",
+      "work": 3.6,
+      "done": "Zamknięto blokujące usterki albo pozostawiono niewykorzystaną rezerwę.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "M2",
+      "name": "Pierwszy działający przyrost odebrany",
+      "start": "2026-11-26",
+      "end": "2026-11-26",
+      "owner": "",
+      "work": 0,
+      "done": "Scenariusz od konta do zapisanego rankingu przechodzi odbiór.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T12",
+      "name": "Rozbudować reguły rankingu i ocenę ograniczeń",
+      "start": "2026-11-17",
+      "end": "2026-11-27",
+      "owner": "JC",
+      "work": 10,
+      "done": "Reguły uwzględniają przedmioty i kwalifikacje; procent nie oznacza szansy przyjęcia.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T13",
+      "name": "Zintegrować wybrany LLM z bazą i profilem",
+      "start": "2026-11-17",
+      "end": "2026-11-30",
+      "owner": "KB",
+      "work": 12,
+      "done": "Model otrzymuje profil, wyniki, ankietę i oferty z bazy. Odpowiedzi i zmiany preferencji są walidowane; ranking przelicza Python. Zapisano konfigurację modelu i kontekstu.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T14",
+      "name": "Dodać filtry, mapę odległości i ulubione",
+      "start": "2026-11-05",
+      "end": "2026-11-18",
+      "owner": "BG",
+      "work": 10,
+      "done": "Filtry i wybór lokalizacji działają; ulubione są zapisane tylko na koncie właściciela.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T15",
+      "name": "Ocenić jakość LLM i sprawdzić integrację",
+      "start": "2026-12-01",
+      "end": "2026-12-11",
+      "owner": "KH",
+      "work": 10,
+      "done": "Na wspólnych danych porównano reguły, sam LLM i podejście łączone oraz co najmniej dwa warianty LLM. Zapisano trafność TOP 10, oceny użyteczności 1-5 i odsetek odpowiedzi niezgodnych z bazą. Zweryfikowano też izolację kont, trwałość danych i uruchomienie na drugim komputerze.",
+      "zakres_na_05_12": "w_toku"
+    },
+    {
+      "id": "T16",
+      "name": "Porównać modele LLM: szybkość i RAM/VRAM",
+      "start": "2026-12-01",
+      "end": "2026-12-14",
+      "owner": "JC",
+      "work": 12,
+      "done": "Dla tych samych pytań, kontekstu i sprzętu zapisano medianę i p95 całkowitego czasu odpowiedzi, szczyt RAM oraz VRAM przy użyciu GPU. Oddzielono rozgrzewkę i pierwsze ładowanie modelu. Wybrano wariant na podstawie jakości i kosztu działania.",
+      "zakres_na_05_12": "w_toku"
+    },
+    {
+      "id": "T17",
+      "name": "Poprawić błędy i powtórzyć ocenę oraz odbiór",
+      "start": "2026-12-15",
+      "end": "2027-01-05",
+      "owner": "JZ",
+      "work": 8,
+      "done": "Usunięto usterki blokujące. Powtórzono scenariusze odbioru oraz porównanie jakości i czasu na niezmienionych danych testowych; wyniki zapisano w raporcie.",
+      "zakres_na_05_12": "pozniej"
+    },
+    {
+      "id": "T18",
+      "name": "Opisać architekturę, algorytm i uruchomienie",
+      "start": "2026-11-17",
+      "end": "2026-11-25",
+      "owner": "JZ",
+      "work": 8,
+      "done": "Opis architektury, profilu, rankingu i uruchomienia oraz szkic dokumentacji są przygotowane na podstawie działających modułów. Wyniki ocen i końcowe widoki uzupełnia T19.",
+      "zakres_na_05_12": "planowane_do_zamkniecia"
+    },
+    {
+      "id": "T19",
+      "name": "Zamknąć dokumentację i przygotować demonstrację",
+      "start": "2027-01-07",
+      "end": "2027-01-12",
+      "owner": "BG",
+      "work": 4,
+      "done": "Dokumentacja zawiera wyniki testów, wkład osób i końcowe widoki; demo działa.",
+      "zakres_na_05_12": "pozniej"
+    },
+    {
+      "id": "T20",
+      "name": "Wykorzystać końcową rezerwę na poprawki",
+      "start": "2027-01-13",
+      "end": "2027-01-15",
+      "owner": "KH",
+      "work": 3.6,
+      "done": "Usunięto końcowe blokery lub zachowano niewykorzystany bufor.",
+      "zakres_na_05_12": "pozniej"
+    },
+    {
+      "id": "M3",
+      "name": "Projekt i dokumentacja gotowe do oddania",
+      "start": "2027-01-18",
+      "end": "2027-01-18",
+      "owner": "",
+      "work": 0,
+      "done": "Działająca aplikacja, źródła, dokumentacja i demonstracja są gotowe.",
+      "zakres_na_05_12": "pozniej"
+    }
+  ]
+}
