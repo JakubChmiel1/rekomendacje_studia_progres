@@ -27,3 +27,6 @@ output/
 tmp/
 .secrets/
 badania/wyniki_lokalne/
+
+# Materiały do prezentacji przechowywane tylko lokalnie
+/dokumentacja/prezentacja/
