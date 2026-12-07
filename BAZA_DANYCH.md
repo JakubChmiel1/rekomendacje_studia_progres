@@ -214,7 +214,7 @@ punktów rekrutacyjnych. Import nie nadpisuje opisów ani kryteriów.
 docker compose up --build -d --wait
 ```
 
-Otwórz [localhost:8501](http://localhost:8501). Gdy w wolumenie istnieje poprzedni
+Otwórz [localhost:8502](http://localhost:8502). Gdy w wolumenie istnieje poprzedni
 `app.db`, aplikacja kopiuje
 go przez mechanizm kopii SQLite do `rekomendacje_studiow.db` i przenosi metadane
 do polskiej tabeli. Stary plik zostaje jako kopia. Schemat ma wersję zapisaną

@@ -78,6 +78,7 @@ Publiczny hosting i tunele nie należą do tej wersji etapu.
 
 ## Dokumentacja
 
+- [Dokumentacja projektu w Wordzie](dokumentacja/Dokumentacja_projektu_do_05_12_2026.docx)
 - [Zakres i stan zadań na 05.12](dokumentacja/ZAKRES_05_12.md)
 - [Opis systemu i wymagania](dokumentacja/OPIS_SYSTEMU.md)
 - [Architektura i przebieg działania](dokumentacja/ARCHITEKTURA.md)
