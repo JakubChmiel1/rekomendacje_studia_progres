@@ -87,5 +87,12 @@ Publiczny hosting i tunele nie należą do tej wersji etapu.
 - [Opis SQLite, danych i algorytmu](BAZA_DANYCH.md)
 - [PDF do przedstawienia postępu](dokumentacja/Postep_projektu_do_05_12_2026.pdf)
 
+Osobny wariant harmonogramu z nakładami i czasami skróconymi około 3 razy:
+[plik GanttProject](dokumentacja/harmonogram/harmonogram_skrocony_3x.gan)
+oraz [PDF z eksportu GanttProject](dokumentacja/harmonogram/harmonogram_skrocony_3x.pdf).
+Nakład wynosi 49,1 h zamiast 147,2 h, a planowany koniec to 17.11.2026.
+Plan odniesienia i diagram postępu do 05.12 pozostają bez zmian; wariant
+nie zwiększa zapisanych procentów wykonania.
+
 Pracujemy na `main`. Przed zmianami wykonaj `git pull --ff-only`, po zmianach
 sprawdź aplikację i wyślij mały commit.
